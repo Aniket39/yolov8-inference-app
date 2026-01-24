@@ -21,7 +21,7 @@ def draw_boxes(results, save_path="outputs/output.jpg"):
             cv2.FONT_HERSHEY_SIMPLEX,
             0.5,
             (0, 255, 0),
-            2
+            1
         )
 
     cv2.imwrite(save_path, img)

@@ -6,7 +6,7 @@ model = YOLOInference("weights/best.pt")
 
 # Run inference
 results = model.predict(
-    image_path="sample_images/test1.jpg",
+    image_path="sample_images/test3.jpg",
     conf=0.4,
     iou=0.5,
     max_dets=100
